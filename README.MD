@@ -14,4 +14,4 @@ uvicorn main:app --reload
 ## Test:
 
 Use Postman or browser:
-http://127.0.0.1:8000/docs
+http://127.0.0.1:8000/docsgit
